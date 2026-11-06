@@ -1,0 +1,14 @@
+generations/generation-0.sh
+  h_517315bec1150f 67-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c007d66b4e7ab502c622712d7d34fc58a28db203",
+  "prompts": {},
+  "humans": {
+    "h_517315bec1150f": {
+      "author": "Manuel Palumbo <manuel@jarcloud.net>"
+    }
+  }
+}
