@@ -1,0 +1,16 @@
+generations/files/network-manager/com.moonlight_stream.Moonlight.desktop
+  h_517315bec1150f 1-9
+generations/files/network-manager/moonlight-launcher.sh
+  h_517315bec1150f 1-145,147-169,172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cef7d0c56fdf4d032f644359b1c8412a473e165d",
+  "prompts": {},
+  "humans": {
+    "h_517315bec1150f": {
+      "author": "Manuel Palumbo <manuel@jarcloud.net>"
+    }
+  }
+}
