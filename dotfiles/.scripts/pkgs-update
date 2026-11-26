@@ -6,6 +6,8 @@ HOLDS=(
 )
 
 readonly AUR_MIN_AGE_SECONDS=$((24 * 60 * 60))
+readonly REFLECTOR_MAX_AGE_SECONDS=$((30 * 24 * 60 * 60))
+readonly MIRRORLIST_FILE=/etc/pacman.d/mirrorlist
 
 # This is a local option, not a yay option.  Strip it before passing the
 # remaining arguments on to yay.
@@ -143,4 +145,23 @@ fi
 
 if "$update_firmware"; then
     sudo fwupdmgr update --assume-yes --no-reboot-check
+fi
+
+now=$(date +%s)
+last_reflector_run=0
+if [[ -r $MIRRORLIST_FILE ]]; then
+    while IFS= read -r line; do
+        if [[ $line =~ ^#[[:space:]]*When:[[:space:]]*(.+)$ ]]; then
+            last_reflector_run=$(date -d "${BASH_REMATCH[1]}" +%s 2>/dev/null) || last_reflector_run=0
+            [[ $last_reflector_run =~ ^[0-9]+$ ]] || last_reflector_run=0
+            break
+        fi
+    done <"$MIRRORLIST_FILE"
+fi
+
+if ((now - last_reflector_run > REFLECTOR_MAX_AGE_SECONDS)) && ! pgrep -x reflector >/dev/null 2>&1; then
+    printf 'Refreshing pacman mirrorlist with reflector in the background.\n'
+    sudo -v
+    sudo sh -c 'setsid -f "$@" </dev/null >/dev/null 2>&1' _ \
+        reflector --latest 20 --protocol https --sort rate --save "$MIRRORLIST_FILE"
 fi
