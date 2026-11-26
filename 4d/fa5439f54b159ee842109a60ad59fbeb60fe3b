@@ -1,0 +1,14 @@
+dotfiles/.bashrc
+  h_517315bec1150f 17-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4dfa5439f54b159ee842109a60ad59fbeb60fe3b",
+  "prompts": {},
+  "humans": {
+    "h_517315bec1150f": {
+      "author": "Manuel Palumbo <manuel@jarcloud.net>"
+    }
+  }
+}
