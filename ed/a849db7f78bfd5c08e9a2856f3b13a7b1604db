@@ -1,0 +1,14 @@
+dotfiles/.scripts/pkgs-update
+  h_517315bec1150f 9-10,149-167
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "eda849db7f78bfd5c08e9a2856f3b13a7b1604db",
+  "prompts": {},
+  "humans": {
+    "h_517315bec1150f": {
+      "author": "Manuel Palumbo <manuel@jarcloud.net>"
+    }
+  }
+}
