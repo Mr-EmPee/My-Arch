@@ -14,4 +14,5 @@ fi
 
 alias fav='~/.config/hypr/scripts/fav-search.sh'
 
-PATH=$PATH:~/.scripts
+export PATH=$PATH:~/.scripts
+export PATH="~/.local/bin:$PATH"
