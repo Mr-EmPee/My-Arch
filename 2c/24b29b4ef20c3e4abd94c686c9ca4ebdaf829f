@@ -1,0 +1,14 @@
+dotfiles/.config/hypr/scripts/battery-check.sh
+  h_517315bec1150f 11-16,21-23,25-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2c24b29b4ef20c3e4abd94c686c9ca4ebdaf829f",
+  "prompts": {},
+  "humans": {
+    "h_517315bec1150f": {
+      "author": "Manuel Palumbo <manuel@jarcloud.net>"
+    }
+  }
+}
