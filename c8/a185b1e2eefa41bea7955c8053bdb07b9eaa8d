@@ -1,0 +1,16 @@
+generations/generation-0.sh
+  h_517315bec1150f 81
+scripts/apply_theme.sh
+  h_517315bec1150f 10-16,18-20,24-26,31-32,34-93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c8a185b1e2eefa41bea7955c8053bdb07b9eaa8d",
+  "prompts": {},
+  "humans": {
+    "h_517315bec1150f": {
+      "author": "Manuel Palumbo <manuel@jarcloud.net>"
+    }
+  }
+}
