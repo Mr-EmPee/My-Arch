@@ -1,3 +1,6 @@
 {
-  "idleDetection.timeout": 18000
+  "idleDetection": {
+    "setAwayOnIdle": false,
+    "timeout": 18000
+  }
 }
